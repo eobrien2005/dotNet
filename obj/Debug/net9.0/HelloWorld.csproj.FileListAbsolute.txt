@@ -1,0 +1,14 @@
+/Users/home/Documents/TrueCoders/repos/HelloWorld/HelloWorld/bin/Debug/net9.0/HelloWorld
+/Users/home/Documents/TrueCoders/repos/HelloWorld/HelloWorld/bin/Debug/net9.0/HelloWorld.deps.json
+/Users/home/Documents/TrueCoders/repos/HelloWorld/HelloWorld/bin/Debug/net9.0/HelloWorld.runtimeconfig.json
+/Users/home/Documents/TrueCoders/repos/HelloWorld/HelloWorld/bin/Debug/net9.0/HelloWorld.dll
+/Users/home/Documents/TrueCoders/repos/HelloWorld/HelloWorld/bin/Debug/net9.0/HelloWorld.pdb
+/Users/home/Documents/TrueCoders/repos/HelloWorld/HelloWorld/obj/Debug/net9.0/HelloWorld.GeneratedMSBuildEditorConfig.editorconfig
+/Users/home/Documents/TrueCoders/repos/HelloWorld/HelloWorld/obj/Debug/net9.0/HelloWorld.AssemblyInfoInputs.cache
+/Users/home/Documents/TrueCoders/repos/HelloWorld/HelloWorld/obj/Debug/net9.0/HelloWorld.AssemblyInfo.cs
+/Users/home/Documents/TrueCoders/repos/HelloWorld/HelloWorld/obj/Debug/net9.0/HelloWorld.csproj.CoreCompileInputs.cache
+/Users/home/Documents/TrueCoders/repos/HelloWorld/HelloWorld/obj/Debug/net9.0/HelloWorld.dll
+/Users/home/Documents/TrueCoders/repos/HelloWorld/HelloWorld/obj/Debug/net9.0/refint/HelloWorld.dll
+/Users/home/Documents/TrueCoders/repos/HelloWorld/HelloWorld/obj/Debug/net9.0/HelloWorld.pdb
+/Users/home/Documents/TrueCoders/repos/HelloWorld/HelloWorld/obj/Debug/net9.0/HelloWorld.genruntimeconfig.cache
+/Users/home/Documents/TrueCoders/repos/HelloWorld/HelloWorld/obj/Debug/net9.0/ref/HelloWorld.dll
